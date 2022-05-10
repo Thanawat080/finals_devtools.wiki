@@ -36,7 +36,7 @@
 
 ## get information api
  > เป็นapiสำหรับเรียกข้อมูลของผู้ที่กดลงทะเบียนมาดู
-  * endpoint = /information
+  * endpoint = /information/:id
   * request METHOD = get
   * response = json
   * พัฒนาโดยใช้ node.js
