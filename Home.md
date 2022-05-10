@@ -40,3 +40,31 @@
   * request METHOD = get
   * response = json
   * พัฒนาโดยใช้ node.js
+
+  ### DATABASE
+  * ใช้ mongoDB ในการเก็บข้อมูล
+  * document ที่ใช้ในflowนี้มี 1 document คือ user document
+
+ ` ตัวอย่าง user document `
+   ```javascript
+
+{
+  "_id": {
+    "$oid": "627a1dc739acbda5c58bae93"
+  },
+  "prefix": "นาย",
+  "fname": "ธนวัมน์",
+  "lname": "เนื่แองรศมี",
+  "type_card": "บัตรประจำตัวประชาชน",
+  "card": "1102785945",
+  "day": "3",
+  "mount": "เมษายน",
+  "year": "2469",
+  "address": "21 หมู่1",
+  "phone": "087605442",
+  "dis": "สมุทรปราการ",
+  "dis1": "เมือง",
+  "dis2": "สำโรงเนหือ",
+  "__v": 0
+}
+```
